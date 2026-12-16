@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-213214-24E1-DivergenceOfAlternatingReciprocalPrimeGaps",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d84649b30384ed0479a0c99b4200f2e3c2b70e037bd74b651edad9b1f05bd33e",
+      "source": {
+        "revision": "d336ab78009c81b758d26d17729d7a6b686ca993",
+        "path": "README.md",
+        "sha256": "8c9b12ce81123252a11436992692e829947bd84968b2ca632946ad71b8e4e48e",
+        "authors": [
+          "Paul Erdős",
+          "Melvyn B. Nathanson"
+        ],
+        "locator": "Section 5, p. 14, equation (5.2) and the surrounding discussion.",
+        "prior_credit": "Tao records the related questions on reciprocals of prime gaps and identifies the role of Zhang’s bounded-gap theorem."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the sequence of real partial sums below diverge?\n\n$$\\sum_{n=1}^N\\frac{(-1)^n}{d_n}$$",
+          "title": "Divergence of alternating reciprocal prime gaps",
+          "value": "The target fixes ordinary convergence through the ordered sequence of finite partial sums."
+        },
+        "zh": {
+          "statement": "下列实数部分和序列是否发散？\n\n$$\\sum_{n=1}^N\\frac{(-1)^n}{d_n}$$",
+          "title": "素数间隔倒数交错级数是否发散",
+          "value": "目标用按原顺序求和所得的有限部分和序列定义通常意义的收敛。"
+        }
+      }
+    }
+  }
 }
